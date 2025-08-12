@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Adaptive Layout</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar">
+      <button class="toggle-btn" id="toggleBtn">☰</button>
+      <ul id="menu" class="menu">
+        <li data-id="dashboard">Dashboard</li>
+        <li data-id="analytics">Analytics</li>
+        <li data-id="reports">Reports</li>
+        <li data-id="settings">Settings</li>
+      </ul>
+    </nav>
+    <!-- Main Content -->
+    <main class="content">
+      <h1>Smart Dashboard</h1>
+      <p>Click the sidebar items to see the menu reorder based on usage!</p>
+      <div id="contentArea">Select a menu item to load content.</div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
